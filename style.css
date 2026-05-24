@@ -1,0 +1,252 @@
+/* style.css */
+
+/* GLOBAL */
+body{
+  font-family:'Segoe UI', sans-serif;
+  background:#0a0a0a;
+  color:#eaeaea;
+  margin:0;
+  scroll-behavior:smooth;
+}
+
+/* NAVBAR */
+nav{
+  padding:15px 0;
+  background:rgba(0,0,0,0.8) !important;
+  backdrop-filter:blur(10px);
+}
+
+.nav-menu a{
+  margin-left:20px;
+  text-decoration:none;
+  color:#bbb;
+  font-weight:500;
+  transition:0.3s;
+}
+
+.nav-menu a:hover{
+  color:#ff1a1a;
+}
+
+/* HERO */
+.hero{
+  min-height:100vh;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  padding:120px 20px 80px;
+
+  background:
+  linear-gradient(rgba(0,0,0,0.7),
+  rgba(0,0,0,0.8)),
+  url('background.jpg');
+
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+
+  color:white;
+}
+
+.profile-img{
+  width:170px;
+  height:170px;
+  object-fit:cover;
+  border-radius:50%;
+  border:4px solid #ff1a1a;
+  margin-bottom:20px;
+
+  box-shadow:0 0 20px rgba(255,0,0,0.5);
+}
+
+/* SECTION */
+.section{
+  padding:70px 20px;
+}
+
+h2{
+  font-weight:bold;
+  margin-bottom:25px;
+  color:#ff1a1a;
+}
+
+/* SKILLS */
+#skills{
+  background:#111;
+}
+
+.skill-bar{
+  margin-bottom:20px;
+}
+
+.skill-bar p{
+  margin-bottom:5px;
+}
+
+.bar{
+  width:100%;
+  height:8px;
+  background:#222;
+  border-radius:10px;
+  overflow:hidden;
+}
+
+.fill{
+  height:100%;
+  background:linear-gradient(90deg,#ff1a1a,#cc0000);
+  border-radius:10px;
+}
+
+/* CARD */
+.card{
+  background:#111;
+  border:1px solid rgba(255,0,0,0.2);
+  border-radius:15px;
+  overflow:hidden;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px) scale(1.02);
+
+  box-shadow:
+  0 0 15px rgba(255,0,0,0.4);
+}
+
+.card img{
+  height:220px;
+  object-fit:cover;
+}
+
+/* PORTFOLIO */
+#portfolio,
+#certificate{
+  background:#111;
+}
+
+.portfolio-wrapper{
+  display:flex;
+  gap:20px;
+  overflow-x:auto;
+  padding-bottom:10px;
+}
+
+.portfolio-wrapper .card{
+  min-width:320px;
+  flex-shrink:0;
+}
+
+/* BUTTON */
+.btn-primary{
+  background:#ff1a1a;
+  border:none;
+}
+
+.btn-primary:hover{
+  background:#cc0000;
+}
+
+/* CERTIFICATE */
+.certificate-img{
+  cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+  background:#000;
+  color:#aaa;
+  padding:15px;
+  border-top:
+  1px solid rgba(255,0,0,0.2);
+}
+
+/* MODAL */
+#imgModal{
+  display:none;
+  position:fixed;
+  z-index:9999;
+  padding:40px;
+  left:0;
+  top:0;
+  width:100%;
+  height:100%;
+  overflow:auto;
+
+  background:rgba(0,0,0,0.95);
+}
+
+.modal-img{
+  display:block;
+  margin:auto;
+  max-width:90%;
+  max-height:90vh;
+  border-radius:12px;
+
+  animation:zoom 0.3s ease;
+}
+
+.close-btn{
+  position:absolute;
+  top:20px;
+  right:40px;
+  color:white;
+  font-size:40px;
+  cursor:pointer;
+}
+
+/* ANIMATION */
+.fade-in{
+  opacity:0;
+  transform:translateY(30px);
+  transition:0.8s;
+}
+
+.fade-in.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* ZOOM */
+@keyframes zoom{
+  from{
+    transform:scale(0.7);
+    opacity:0;
+  }
+
+  to{
+    transform:scale(1);
+    opacity:1;
+  }
+}
+
+/* EXPERIENCE TEXT */
+#experience .card h5,
+#experience .card small,
+#experience .card p{
+  color: white !important;
+}
+
+/* BIAR CARD LEBIH TERANG */
+#experience .card{
+  background: #111 !important;
+  border: 1px solid rgba(255,0,0,0.2);
+}
+
+/* PORTFOLIO TEXT */
+#portfolio .card h5,
+#portfolio .card p{
+  color: white !important;
+}
+
+/* CERTIFICATE TEXT */
+#certificate .card h5,
+#certificate .card p{
+  color: white !important;
+}
+
+/* CARD BODY */
+.card-body{
+  background: #111;
+}
